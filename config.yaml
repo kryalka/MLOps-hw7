@@ -1,0 +1,64 @@
+engine: llama-server
+models_dir: models
+
+server:
+  host: 127.0.0.1
+  port: 18087
+  flags:
+    -c: 12288 # Общий размер контекста в токенах
+    -np: 3 # Для обработки до трёх запросов одновременно
+    -t: 4 # Четыре потока CPU для генерации ответа
+    -tb: 4 # Четыре потока CPU для обработки запроса
+    -ctk: f16 # Тип данных для ключей
+    -ctv: f16 # Тип данных для значений
+    -fa: "off" # Оптимизация вычислений внимания выключена
+    -b: 512 # Размер пакета токенов, который сервер передаёт на обработку
+    -ub: 512 # Размер одного вычислительного блока внутри пакета
+    --no-context-shift: null # Отключение сдвига окна контекста
+
+repeats: 3
+warmup_tokens: 16
+rss_interval_seconds: 0.1 # Интервал в секундах для измерения RSS памяти
+
+generation:
+  temperature: 0
+  seed: 42
+  ignore_eos: true # Игнорируем токен конца последовательности при генерации
+
+prompts:
+  short: prompts/short.txt
+  long: prompts/long.txt
+
+configs:
+  - name: Q4 / Metal
+    file: qwen2.5-0.5b-instruct-q4_k_m.gguf
+    gpu_layers: 99
+  - name: Q4 / CPU
+    file: qwen2.5-0.5b-instruct-q4_k_m.gguf
+    gpu_layers: 0
+  - name: Q8 / Metal
+    file: qwen2.5-0.5b-instruct-q8_0.gguf
+    gpu_layers: 99
+
+cases:
+  - name: База
+    prompt: short
+    output_tokens: 128
+    parallel: 1
+  - name: Длинный вход
+    prompt: long
+    output_tokens: 128
+    parallel: 1
+    prompt_cache: [false, true, true]
+  - name: Длинный выход
+    prompt: short
+    output_tokens: 512
+    parallel: 1
+  - name: 2 запроса
+    prompt: short
+    output_tokens: 128
+    parallel: 2
+  - name: 3 запроса
+    prompt: short
+    output_tokens: 128
+    parallel: 3

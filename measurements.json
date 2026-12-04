@@ -1,0 +1,1940 @@
+{
+  "engine": "ggml_metal_library_init: using embedded metal library\nggml_metal_library_init: loaded in 0.023 sec\nggml_metal_device_init: GPU name:   Apple M4\nggml_metal_device_init: GPU family: MTLGPUFamilyApple9  (1009)\nggml_metal_device_init: GPU family: MTLGPUFamilyCommon3 (3003)\nggml_metal_device_init: GPU family: MTLGPUFamilyMetal3  (5001)\nggml_metal_device_init: simdgroup reduction   = true\nggml_metal_device_init: simdgroup matrix mul. = true\nggml_metal_device_init: has unified memory    = true\nggml_metal_device_init: has bfloat            = true\nggml_metal_device_init: use residency sets    = true\nggml_metal_device_init: use shared buffers    = true\nggml_metal_device_init: recommendedMaxWorkingSetSize  = 11453.25 MB\nversion: 6780 (b22572e9)\nbuilt with Apple clang version 15.0.0 (clang-1500.3.9.4) for arm64-apple-darwin23.6.0",
+  "platform": "macOS-15.7.1-arm64-arm-64bit",
+  "configs": [
+    {
+      "name": "Q4 / Metal",
+      "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "bytes": 491400032,
+      "args": [
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "18087",
+        "-ngl",
+        "99",
+        "-c",
+        "12288",
+        "-np",
+        "3",
+        "-t",
+        "4",
+        "-tb",
+        "4",
+        "-ctk",
+        "f16",
+        "-ctv",
+        "f16",
+        "-fa",
+        "off",
+        "-b",
+        "512",
+        "-ub",
+        "512",
+        "--no-context-shift"
+      ]
+    },
+    {
+      "name": "Q4 / CPU",
+      "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "bytes": 491400032,
+      "args": [
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "18087",
+        "-ngl",
+        "0",
+        "-c",
+        "12288",
+        "-np",
+        "3",
+        "-t",
+        "4",
+        "-tb",
+        "4",
+        "-ctk",
+        "f16",
+        "-ctv",
+        "f16",
+        "-fa",
+        "off",
+        "-b",
+        "512",
+        "-ub",
+        "512",
+        "--no-context-shift"
+      ]
+    },
+    {
+      "name": "Q8 / Metal",
+      "file": "qwen2.5-0.5b-instruct-q8_0.gguf",
+      "bytes": 675710816,
+      "args": [
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "18087",
+        "-ngl",
+        "99",
+        "-c",
+        "12288",
+        "-np",
+        "3",
+        "-t",
+        "4",
+        "-tb",
+        "4",
+        "-ctk",
+        "f16",
+        "-ctv",
+        "f16",
+        "-fa",
+        "off",
+        "-b",
+        "512",
+        "-ub",
+        "512",
+        "--no-context-shift"
+      ]
+    }
+  ],
+  "batches": [
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 47.137,
+          "ttft_ms": 50.86079100000007,
+          "latency_ms": 1843.152125,
+          "tpot_ms": 14.0005390625,
+          "tokens_s": 71.42582121558935
+        }
+      ],
+      "batch_ms": 1843.152125,
+      "throughput": 69.446248230867,
+      "rss_mib": 698.046875,
+      "config": "Q4 / Metal",
+      "case": "База",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 105.92,
+          "ttft_ms": 110.52820899999993,
+          "latency_ms": 2106.6542499999996,
+          "tpot_ms": 15.58528125,
+          "tokens_s": 64.16310260682656
+        }
+      ],
+      "batch_ms": 2106.6542499999996,
+      "throughput": 60.75985178868342,
+      "rss_mib": 698.25,
+      "config": "Q4 / Metal",
+      "case": "База",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 101.448,
+          "ttft_ms": 105.37041700000049,
+          "latency_ms": 2160.0206670000002,
+          "tpot_ms": 16.0527265625,
+          "tokens_s": 62.29471336888351
+        }
+      ],
+      "batch_ms": 2160.0206670000002,
+      "throughput": 59.25869226879947,
+      "rss_mib": 700.078125,
+      "config": "Q4 / Metal",
+      "case": "База",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 2824,
+          "cached_tokens": 0,
+          "prefill_ms": 3282.987,
+          "ttft_ms": 3288.4551670000005,
+          "latency_ms": 5987.117874999999,
+          "tpot_ms": 21.0808515625,
+          "tokens_s": 47.436413896052734
+        }
+      ],
+      "batch_ms": 5987.117874999999,
+      "throughput": 21.37923499627106,
+      "rss_mib": 714.5625,
+      "config": "Q4 / Metal",
+      "case": "Длинный вход",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 19.593,
+          "ttft_ms": 24.074708000000555,
+          "latency_ms": 3374.178499999999,
+          "tpot_ms": 26.1679609375,
+          "tokens_s": 38.2146703133812
+        }
+      ],
+      "batch_ms": 3374.178499999999,
+      "throughput": 37.935159624779786,
+      "rss_mib": 716.75,
+      "config": "Q4 / Metal",
+      "case": "Длинный вход",
+      "repeat": 1,
+      "step": 2,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 25.97,
+          "ttft_ms": 32.46704199999684,
+          "latency_ms": 2927.4370419999977,
+          "tpot_ms": 22.61471875,
+          "tokens_s": 44.218989015726756
+        }
+      ],
+      "batch_ms": 2927.4370419999977,
+      "throughput": 43.724253728972286,
+      "rss_mib": 691.375,
+      "config": "Q4 / Metal",
+      "case": "Длинный вход",
+      "repeat": 1,
+      "step": 3,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 2824,
+          "cached_tokens": 0,
+          "prefill_ms": 3046.557,
+          "ttft_ms": 3050.3455419999987,
+          "latency_ms": 5776.133083999998,
+          "tpot_ms": 21.286859375,
+          "tokens_s": 46.977338572285284
+        }
+      ],
+      "batch_ms": 5776.133083999998,
+      "throughput": 22.16015423096163,
+      "rss_mib": 693.484375,
+      "config": "Q4 / Metal",
+      "case": "Длинный вход",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 21.125,
+          "ttft_ms": 26.229209000000253,
+          "latency_ms": 2748.895459,
+          "tpot_ms": 21.26609375,
+          "tokens_s": 47.02321036273999
+        }
+      ],
+      "batch_ms": 2748.895459,
+      "throughput": 46.5641570984166,
+      "rss_mib": 695.34375,
+      "config": "Q4 / Metal",
+      "case": "Длинный вход",
+      "repeat": 2,
+      "step": 2,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 22.593,
+          "ttft_ms": 28.0714169999996,
+          "latency_ms": 2750.743707999998,
+          "tpot_ms": 21.2686328125,
+          "tokens_s": 47.017596702891026
+        }
+      ],
+      "batch_ms": 2750.743707999998,
+      "throughput": 46.5328702298717,
+      "rss_mib": 697.171875,
+      "config": "Q4 / Metal",
+      "case": "Длинный вход",
+      "repeat": 2,
+      "step": 3,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 2824,
+          "cached_tokens": 0,
+          "prefill_ms": 3074.317,
+          "ttft_ms": 3080.232958,
+          "latency_ms": 5822.486082999998,
+          "tpot_ms": 21.4179453125,
+          "tokens_s": 46.689819467247275
+        }
+      ],
+      "batch_ms": 5822.486082999998,
+      "throughput": 21.983736530298213,
+      "rss_mib": 697.5625,
+      "config": "Q4 / Metal",
+      "case": "Длинный вход",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 24.872,
+          "ttft_ms": 30.322292000001028,
+          "latency_ms": 2742.3322920000005,
+          "tpot_ms": 21.184078125,
+          "tokens_s": 47.205263976999234
+        }
+      ],
+      "batch_ms": 2742.3322920000005,
+      "throughput": 46.67559812988556,
+      "rss_mib": 697.671875,
+      "config": "Q4 / Metal",
+      "case": "Длинный вход",
+      "repeat": 3,
+      "step": 2,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 21.351,
+          "ttft_ms": 27.291208000001177,
+          "latency_ms": 2777.0817910000005,
+          "tpot_ms": 21.4742578125,
+          "tokens_s": 46.567383549707955
+        }
+      ],
+      "batch_ms": 2777.0817910000005,
+      "throughput": 46.091548478991115,
+      "rss_mib": 697.703125,
+      "config": "Q4 / Metal",
+      "case": "Длинный вход",
+      "repeat": 3,
+      "step": 3,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 512,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 104.013,
+          "ttft_ms": 107.92879200000272,
+          "latency_ms": 8341.197042000005,
+          "tpot_ms": 16.080798828125,
+          "tokens_s": 62.185965429218584
+        }
+      ],
+      "batch_ms": 8341.197042000005,
+      "throughput": 61.382077107392675,
+      "rss_mib": 698.0,
+      "config": "Q4 / Metal",
+      "case": "Длинный выход",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 512,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 89.323,
+          "ttft_ms": 92.9157079999996,
+          "latency_ms": 8175.7398749999975,
+          "tpot_ms": 15.78678125,
+          "tokens_s": 63.34413482799098
+        }
+      ],
+      "batch_ms": 8175.7398749999975,
+      "throughput": 62.62430163239509,
+      "rss_mib": 698.234375,
+      "config": "Q4 / Metal",
+      "case": "Длинный выход",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 512,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 109.941,
+          "ttft_ms": 116.20187500000156,
+          "latency_ms": 9407.393542000002,
+          "tpot_ms": 18.1518203125,
+          "tokens_s": 55.090893518341176
+        }
+      ],
+      "batch_ms": 9407.393542000002,
+      "throughput": 54.42527706682391,
+      "rss_mib": 698.59375,
+      "config": "Q4 / Metal",
+      "case": "Длинный выход",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 207.264,
+          "ttft_ms": 211.5479999999934,
+          "latency_ms": 2540.212624999995,
+          "tpot_ms": 18.194046875,
+          "tokens_s": 54.96303306627597
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 209.06,
+          "ttft_ms": 214.16758300000538,
+          "latency_ms": 2541.8669160000036,
+          "tpot_ms": 18.1828671875,
+          "tokens_s": 54.99682694088313
+        }
+      ],
+      "batch_ms": 2541.8669160000036,
+      "throughput": 100.71337660858073,
+      "rss_mib": 701.015625,
+      "config": "Q4 / Metal",
+      "case": "2 запроса",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 2
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 134.301,
+          "ttft_ms": 238.27937500000473,
+          "latency_ms": 2505.1451249999986,
+          "tpot_ms": 17.7134765625,
+          "tokens_s": 56.45419161346521
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 99.45,
+          "ttft_ms": 104.17795800000818,
+          "latency_ms": 2490.2883750000055,
+          "tpot_ms": 18.6432578125,
+          "tokens_s": 53.63869394808864
+        }
+      ],
+      "batch_ms": 2505.880042000001,
+      "throughput": 102.15971862550948,
+      "rss_mib": 702.78125,
+      "config": "Q4 / Metal",
+      "case": "2 запроса",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 2
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 200.152,
+          "ttft_ms": 201.92200000001037,
+          "latency_ms": 2532.8028750000017,
+          "tpot_ms": 18.205890625,
+          "tokens_s": 54.92727714330098
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 200.414,
+          "ttft_ms": 204.17254200000912,
+          "latency_ms": 2535.395292000004,
+          "tpot_ms": 18.2090625,
+          "tokens_s": 54.91770924505311
+        }
+      ],
+      "batch_ms": 2535.395292000004,
+      "throughput": 100.97044859543725,
+      "rss_mib": 706.375,
+      "config": "Q4 / Metal",
+      "case": "2 запроса",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 2
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 242.509,
+          "ttft_ms": 359.68312500000366,
+          "latency_ms": 3252.259334000001,
+          "tpot_ms": 22.597234375,
+          "tokens_s": 44.253202998431085
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 110.971,
+          "ttft_ms": 118.75287500001264,
+          "latency_ms": 3215.2440000000124,
+          "tpot_ms": 24.2082890625,
+          "tokens_s": 41.30816504290079
+        },
+        {
+          "slot": 2,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 242.977,
+          "ttft_ms": 361.4251250000109,
+          "latency_ms": 3253.2121250000046,
+          "tpot_ms": 22.591640625,
+          "tokens_s": 44.26416020859485
+        }
+      ],
+      "batch_ms": 3253.2121250000046,
+      "throughput": 118.03718455647876,
+      "rss_mib": 707.140625,
+      "config": "Q4 / Metal",
+      "case": "3 запроса",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 3
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 210.082,
+          "ttft_ms": 214.8594579999923,
+          "latency_ms": 3302.2547919999993,
+          "tpot_ms": 24.12115625,
+          "tokens_s": 41.45738245860416
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 130.421,
+          "ttft_ms": 343.8954169999988,
+          "latency_ms": 3317.716374999989,
+          "tpot_ms": 23.2313671875,
+          "tokens_s": 43.04524963722607
+        },
+        {
+          "slot": 2,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 210.55,
+          "ttft_ms": 215.89849999999444,
+          "latency_ms": 3303.4801670000033,
+          "tpot_ms": 24.1212890625,
+          "tokens_s": 41.457154193083454
+        }
+      ],
+      "batch_ms": 3320.35587499999,
+      "throughput": 115.65025390538933,
+      "rss_mib": 707.1875,
+      "config": "Q4 / Metal",
+      "case": "3 запроса",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 3
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 106.073,
+          "ttft_ms": 315.7994999999971,
+          "latency_ms": 3263.0576659999947,
+          "tpot_ms": 23.024578125,
+          "tokens_s": 43.43184898203211
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 204.43,
+          "ttft_ms": 208.73454200000197,
+          "latency_ms": 3246.4361250000024,
+          "tpot_ms": 23.731328125,
+          "tokens_s": 42.138391696103184
+        },
+        {
+          "slot": 2,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 205.261,
+          "ttft_ms": 210.22062500000516,
+          "latency_ms": 3247.8482080000076,
+          "tpot_ms": 23.73003125,
+          "tokens_s": 42.14069461033685
+        }
+      ],
+      "batch_ms": 3263.914416000006,
+      "throughput": 117.65014367950245,
+      "rss_mib": 710.734375,
+      "config": "Q4 / Metal",
+      "case": "3 запроса",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 3
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 225.973,
+          "ttft_ms": 228.1092919999992,
+          "latency_ms": 2282.4944589999914,
+          "tpot_ms": 16.0497421875,
+          "tokens_s": 62.306296781441674
+        }
+      ],
+      "batch_ms": 2282.4944589999914,
+      "throughput": 56.078997035585125,
+      "rss_mib": 732.6875,
+      "config": "Q4 / CPU",
+      "case": "База",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 262.984,
+          "ttft_ms": 265.93391699999813,
+          "latency_ms": 2396.5272089999985,
+          "tpot_ms": 16.6449375,
+          "tokens_s": 60.07832711898137
+        }
+      ],
+      "batch_ms": 2396.5272089999985,
+      "throughput": 53.41061829772035,
+      "rss_mib": 737.234375,
+      "config": "Q4 / CPU",
+      "case": "База",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 266.817,
+          "ttft_ms": 269.3136670000058,
+          "latency_ms": 2545.1565420000006,
+          "tpot_ms": 17.7788515625,
+          "tokens_s": 56.2466026832266
+        }
+      ],
+      "batch_ms": 2545.1565420000006,
+      "throughput": 50.2916020636659,
+      "rss_mib": 743.609375,
+      "config": "Q4 / CPU",
+      "case": "База",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 2824,
+          "cached_tokens": 0,
+          "prefill_ms": 7566.59,
+          "ttft_ms": 7570.555708000001,
+          "latency_ms": 10534.95054199999,
+          "tpot_ms": 23.1496484375,
+          "tokens_s": 43.19720028145675
+        }
+      ],
+      "batch_ms": 10534.95054199999,
+      "throughput": 12.150033309572619,
+      "rss_mib": 944.078125,
+      "config": "Q4 / CPU",
+      "case": "Длинный вход",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 22.184,
+          "ttft_ms": 25.27645799999334,
+          "latency_ms": 2912.281207999996,
+          "tpot_ms": 22.552546875,
+          "tokens_s": 44.34088999094476
+        }
+      ],
+      "batch_ms": 2912.281207999996,
+      "throughput": 43.95179958871615,
+      "rss_mib": 944.109375,
+      "config": "Q4 / CPU",
+      "case": "Длинный вход",
+      "repeat": 1,
+      "step": 2,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 26.75,
+          "ttft_ms": 31.986667000012403,
+          "latency_ms": 2997.9716670000016,
+          "tpot_ms": 23.170265625,
+          "tokens_s": 43.158762881036246
+        }
+      ],
+      "batch_ms": 2997.9716670000016,
+      "throughput": 42.695533586575394,
+      "rss_mib": 944.234375,
+      "config": "Q4 / CPU",
+      "case": "Длинный вход",
+      "repeat": 1,
+      "step": 3,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 2824,
+          "cached_tokens": 0,
+          "prefill_ms": 7374.537,
+          "ttft_ms": 7378.243167000008,
+          "latency_ms": 10335.611,
+          "tpot_ms": 23.102515625,
+          "tokens_s": 43.28532945208213
+        }
+      ],
+      "batch_ms": 10335.611,
+      "throughput": 12.384367020004913,
+      "rss_mib": 946.171875,
+      "config": "Q4 / CPU",
+      "case": "Длинный вход",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 24.181,
+          "ttft_ms": 28.748832999994534,
+          "latency_ms": 3044.1161669999983,
+          "tpot_ms": 23.5546484375,
+          "tokens_s": 42.45446509861542
+        }
+      ],
+      "batch_ms": 3044.1161669999983,
+      "throughput": 42.048329622763724,
+      "rss_mib": 946.203125,
+      "config": "Q4 / CPU",
+      "case": "Длинный вход",
+      "repeat": 2,
+      "step": 2,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 29.089,
+          "ttft_ms": 33.22204100000192,
+          "latency_ms": 2987.373375000004,
+          "tpot_ms": 23.0777890625,
+          "tokens_s": 43.331707265880986
+        }
+      ],
+      "batch_ms": 2987.373375000004,
+      "throughput": 42.84700435210909,
+      "rss_mib": 946.203125,
+      "config": "Q4 / CPU",
+      "case": "Длинный вход",
+      "repeat": 2,
+      "step": 3,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 2824,
+          "cached_tokens": 0,
+          "prefill_ms": 7390.795,
+          "ttft_ms": 7394.427417000017,
+          "latency_ms": 10993.522875000011,
+          "tpot_ms": 28.115421875,
+          "tokens_s": 35.56766832260097
+        }
+      ],
+      "batch_ms": 10993.522875000011,
+      "throughput": 11.643219508014157,
+      "rss_mib": 946.234375,
+      "config": "Q4 / CPU",
+      "case": "Длинный вход",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 26.847,
+          "ttft_ms": 30.773582999984228,
+          "latency_ms": 3176.5037909999874,
+          "tpot_ms": 24.573875,
+          "tokens_s": 40.69362280063685
+        }
+      ],
+      "batch_ms": 3176.5037909999874,
+      "throughput": 40.29587509470739,
+      "rss_mib": 946.234375,
+      "config": "Q4 / CPU",
+      "case": "Длинный вход",
+      "repeat": 3,
+      "step": 2,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 23.071,
+          "ttft_ms": 26.54116699997644,
+          "latency_ms": 3233.4522499999994,
+          "tpot_ms": 25.0492578125,
+          "tokens_s": 39.92134247989508
+        }
+      ],
+      "batch_ms": 3233.4522499999994,
+      "throughput": 39.586172951835,
+      "rss_mib": 946.265625,
+      "config": "Q4 / CPU",
+      "case": "Длинный вход",
+      "repeat": 3,
+      "step": 3,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 512,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 344.317,
+          "ttft_ms": 347.1827909999945,
+          "latency_ms": 10076.253791,
+          "tpot_ms": 19.00236328125,
+          "tokens_s": 52.62503327608306
+        }
+      ],
+      "batch_ms": 10076.253791,
+      "throughput": 50.81253515640037,
+      "rss_mib": 948.453125,
+      "config": "Q4 / CPU",
+      "case": "Длинный выход",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 512,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 264.438,
+          "ttft_ms": 267.9452079999862,
+          "latency_ms": 9483.797832999982,
+          "tpot_ms": 17.999416015625,
+          "tokens_s": 55.55735803494493
+        }
+      ],
+      "batch_ms": 9483.797832999982,
+      "throughput": 53.98681087638079,
+      "rss_mib": 949.328125,
+      "config": "Q4 / CPU",
+      "case": "Длинный выход",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 512,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 268.202,
+          "ttft_ms": 272.23279199998274,
+          "latency_ms": 9459.723249999995,
+          "tpot_ms": 17.94425,
+          "tokens_s": 55.72815804505621
+        }
+      ],
+      "batch_ms": 9459.723249999995,
+      "throughput": 54.12420495493885,
+      "rss_mib": 949.328125,
+      "config": "Q4 / CPU",
+      "case": "Длинный выход",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 405.478,
+          "ttft_ms": 408.0145830000106,
+          "latency_ms": 3963.1604999999863,
+          "tpot_ms": 27.7737421875,
+          "tokens_s": 36.005230884949505
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 405.602,
+          "ttft_ms": 408.5724999999911,
+          "latency_ms": 3963.924791000011,
+          "tpot_ms": 27.7733203125,
+          "tokens_s": 36.005777802156686
+        }
+      ],
+      "batch_ms": 3963.924791000011,
+      "throughput": 64.5824564031188,
+      "rss_mib": 949.90625,
+      "config": "Q4 / CPU",
+      "case": "2 запроса",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 2
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 387.569,
+          "ttft_ms": 389.36749999999165,
+          "latency_ms": 3954.80225,
+          "tpot_ms": 27.8546171875,
+          "tokens_s": 35.900690835871856
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 387.838,
+          "ttft_ms": 391.3809160000028,
+          "latency_ms": 3956.910499999992,
+          "tpot_ms": 27.854171875,
+          "tokens_s": 35.90126479033942
+        }
+      ],
+      "batch_ms": 3956.910499999992,
+      "throughput": 64.69693969575519,
+      "rss_mib": 949.921875,
+      "config": "Q4 / CPU",
+      "case": "2 запроса",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 2
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 258.877,
+          "ttft_ms": 526.9451249999975,
+          "latency_ms": 4258.358083000019,
+          "tpot_ms": 29.1503203125,
+          "tokens_s": 34.30494036702534
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 265.046,
+          "ttft_ms": 268.28512500000556,
+          "latency_ms": 4242.2690420000035,
+          "tpot_ms": 31.0468515625,
+          "tokens_s": 32.209385160582656
+        }
+      ],
+      "batch_ms": 4258.7861250000005,
+      "throughput": 60.11102518091349,
+      "rss_mib": 949.953125,
+      "config": "Q4 / CPU",
+      "case": "2 запроса",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 2
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 513.615,
+          "ttft_ms": 515.6798330000072,
+          "latency_ms": 5554.418375000012,
+          "tpot_ms": 39.365140625,
+          "tokens_s": 25.403186274023376
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 298.077,
+          "ttft_ms": 815.9138329999962,
+          "latency_ms": 5572.238207999988,
+          "tpot_ms": 37.157953125,
+          "tokens_s": 26.91213901465408
+        },
+        {
+          "slot": 2,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 513.864,
+          "ttft_ms": 518.1287080000061,
+          "latency_ms": 5557.196833000006,
+          "tpot_ms": 39.36725,
+          "tokens_s": 25.401825121134955
+        }
+      ],
+      "batch_ms": 5572.639250000009,
+      "throughput": 68.90810310392861,
+      "rss_mib": 951.90625,
+      "config": "Q4 / CPU",
+      "case": "3 запроса",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 3
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 478.179,
+          "ttft_ms": 479.60645800000634,
+          "latency_ms": 5229.894833000003,
+          "tpot_ms": 37.11140625,
+          "tokens_s": 26.945893487935397
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 478.487,
+          "ttft_ms": 480.8214159999977,
+          "latency_ms": 5231.262958000002,
+          "tpot_ms": 37.110765625,
+          "tokens_s": 26.94635864171827
+        },
+        {
+          "slot": 2,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 478.752,
+          "ttft_ms": 483.15433299998745,
+          "latency_ms": 5233.423999999985,
+          "tpot_ms": 37.1103125,
+          "tokens_s": 26.946687662627472
+        }
+      ],
+      "batch_ms": 5233.423999999985,
+      "throughput": 73.37452497638279,
+      "rss_mib": 951.96875,
+      "config": "Q4 / CPU",
+      "case": "3 запроса",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 3
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 523.535,
+          "ttft_ms": 790.2207909999959,
+          "latency_ms": 5609.389791000012,
+          "tpot_ms": 37.647625,
+          "tokens_s": 26.562100530909987
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 264.661,
+          "ttft_ms": 267.9672499999981,
+          "latency_ms": 5578.778166000006,
+          "tpot_ms": 41.4904921875,
+          "tokens_s": 24.101907383525177
+        },
+        {
+          "slot": 2,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 524.221,
+          "ttft_ms": 792.7029169999855,
+          "latency_ms": 5611.698916999984,
+          "tpot_ms": 37.6445078125,
+          "tokens_s": 26.56430002965655
+        }
+      ],
+      "batch_ms": 5611.698916999984,
+      "throughput": 68.42847516938534,
+      "rss_mib": 952.84375,
+      "config": "Q4 / CPU",
+      "case": "3 запроса",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 3
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 41.482,
+          "ttft_ms": 43.77404199999546,
+          "latency_ms": 2290.9794999999917,
+          "tpot_ms": 17.5545234375,
+          "tokens_s": 56.965374398247604
+        }
+      ],
+      "batch_ms": 2290.9794999999917,
+      "throughput": 55.87129871742653,
+      "rss_mib": 871.4375,
+      "config": "Q8 / Metal",
+      "case": "База",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 103.89,
+          "ttft_ms": 109.47708399999101,
+          "latency_ms": 2556.308374999986,
+          "tpot_ms": 19.1113984375,
+          "tokens_s": 52.324794717157914
+        }
+      ],
+      "batch_ms": 2556.308374999986,
+      "throughput": 50.07220617504752,
+      "rss_mib": 873.453125,
+      "config": "Q8 / Metal",
+      "case": "База",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 100.795,
+          "ttft_ms": 104.87137499998767,
+          "latency_ms": 2516.96020899999,
+          "tpot_ms": 18.8433515625,
+          "tokens_s": 53.069115474663846
+        }
+      ],
+      "batch_ms": 2516.96020899999,
+      "throughput": 50.85499545932652,
+      "rss_mib": 875.328125,
+      "config": "Q8 / Metal",
+      "case": "База",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 2824,
+          "cached_tokens": 0,
+          "prefill_ms": 3057.135,
+          "ttft_ms": 3062.5054579999755,
+          "latency_ms": 6190.745207999981,
+          "tpot_ms": 24.4319453125,
+          "tokens_s": 40.930019579258584
+        }
+      ],
+      "batch_ms": 6190.745207999981,
+      "throughput": 20.676024565603537,
+      "rss_mib": 889.625,
+      "config": "Q8 / Metal",
+      "case": "Длинный вход",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 27.0,
+          "ttft_ms": 31.43383300002256,
+          "latency_ms": 3293.659417000015,
+          "tpot_ms": 25.4798125,
+          "tokens_s": 39.24675662350341
+        }
+      ],
+      "batch_ms": 3293.659417000015,
+      "throughput": 38.86254885351415,
+      "rss_mib": 889.78125,
+      "config": "Q8 / Metal",
+      "case": "Длинный вход",
+      "repeat": 1,
+      "step": 2,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 26.234,
+          "ttft_ms": 31.09691700001349,
+          "latency_ms": 3195.608083999986,
+          "tpot_ms": 24.7190234375,
+          "tokens_s": 40.45467259369761
+        }
+      ],
+      "batch_ms": 3195.608083999986,
+      "throughput": 40.05497440092237,
+      "rss_mib": 890.125,
+      "config": "Q8 / Metal",
+      "case": "Длинный вход",
+      "repeat": 1,
+      "step": 3,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 2824,
+          "cached_tokens": 0,
+          "prefill_ms": 3121.674,
+          "ttft_ms": 3125.89383400001,
+          "latency_ms": 6355.6737499999945,
+          "tpot_ms": 25.2263671875,
+          "tokens_s": 39.64106256629426
+        }
+      ],
+      "batch_ms": 6355.6737499999945,
+      "throughput": 20.139485605283014,
+      "rss_mib": 892.15625,
+      "config": "Q8 / Metal",
+      "case": "Длинный вход",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 25.212,
+          "ttft_ms": 30.00804200001994,
+          "latency_ms": 3166.4363339999964,
+          "tpot_ms": 24.496203125,
+          "tokens_s": 40.8226530004331
+        }
+      ],
+      "batch_ms": 3166.4363339999964,
+      "throughput": 40.42399293666018,
+      "rss_mib": 892.4375,
+      "config": "Q8 / Metal",
+      "case": "Длинный вход",
+      "repeat": 2,
+      "step": 2,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 21.788,
+          "ttft_ms": 26.392084000008253,
+          "latency_ms": 3312.3147090000202,
+          "tpot_ms": 25.6639453125,
+          "tokens_s": 38.96517031280204
+        }
+      ],
+      "batch_ms": 3312.3147090000202,
+      "throughput": 38.64367104134344,
+      "rss_mib": 892.46875,
+      "config": "Q8 / Metal",
+      "case": "Длинный вход",
+      "repeat": 2,
+      "step": 3,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 2824,
+          "cached_tokens": 0,
+          "prefill_ms": 3050.915,
+          "ttft_ms": 3055.9095000000125,
+          "latency_ms": 6256.510832999993,
+          "tpot_ms": 24.9993125,
+          "tokens_s": 40.00110003025083
+        }
+      ],
+      "batch_ms": 6256.510832999993,
+      "throughput": 20.45868750436161,
+      "rss_mib": 892.71875,
+      "config": "Q8 / Metal",
+      "case": "Длинный вход",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 24.211,
+          "ttft_ms": 29.631499999993594,
+          "latency_ms": 3274.0397919999964,
+          "tpot_ms": 25.3373125,
+          "tokens_s": 39.467484959188155
+        }
+      ],
+      "batch_ms": 3274.0397919999964,
+      "throughput": 39.09543198368071,
+      "rss_mib": 894.53125,
+      "config": "Q8 / Metal",
+      "case": "Длинный вход",
+      "repeat": 3,
+      "step": 2,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 2824,
+          "output_tokens": 128,
+          "processed_tokens": 1,
+          "cached_tokens": 2823,
+          "prefill_ms": 22.983,
+          "ttft_ms": 28.06791700001554,
+          "latency_ms": 3247.0732499999995,
+          "tpot_ms": 25.1466484375,
+          "tokens_s": 39.766730842299744
+        }
+      ],
+      "batch_ms": 3247.0732499999995,
+      "throughput": 39.42011471407367,
+      "rss_mib": 894.625,
+      "config": "Q8 / Metal",
+      "case": "Длинный вход",
+      "repeat": 3,
+      "step": 3,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 512,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 85.477,
+          "ttft_ms": 88.03975000000719,
+          "latency_ms": 11046.290792000036,
+          "tpot_ms": 21.40134765625,
+          "tokens_s": 46.72602941002
+        }
+      ],
+      "batch_ms": 11046.290792000036,
+      "throughput": 46.350400296432674,
+      "rss_mib": 896.546875,
+      "config": "Q8 / Metal",
+      "case": "Длинный выход",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 512,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 130.523,
+          "ttft_ms": 133.56870799998433,
+          "latency_ms": 10111.048832999984,
+          "tpot_ms": 19.486533203125,
+          "tokens_s": 51.317491396552406
+        }
+      ],
+      "batch_ms": 10111.048832999984,
+      "throughput": 50.63767453371974,
+      "rss_mib": 896.8125,
+      "config": "Q8 / Metal",
+      "case": "Длинный выход",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 512,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 108.017,
+          "ttft_ms": 111.94920799999863,
+          "latency_ms": 10267.278207999992,
+          "tpot_ms": 19.8345859375,
+          "tokens_s": 50.4169839063473
+        }
+      ],
+      "batch_ms": 10267.278207999992,
+      "throughput": 49.86715949715506,
+      "rss_mib": 897.109375,
+      "config": "Q8 / Metal",
+      "case": "Длинный выход",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 1
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 132.105,
+          "ttft_ms": 136.36400000001458,
+          "latency_ms": 2677.1954590000178,
+          "tpot_ms": 19.844578125,
+          "tokens_s": 50.391597830956655
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 200.253,
+          "ttft_ms": 337.58399999999256,
+          "latency_ms": 2703.7837500000137,
+          "tpot_ms": 18.48553125,
+          "tokens_s": 54.09636252677347
+        }
+      ],
+      "batch_ms": 2703.7837500000137,
+      "throughput": 94.68212833219324,
+      "rss_mib": 897.828125,
+      "config": "Q8 / Metal",
+      "case": "2 запроса",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 2
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 103.454,
+          "ttft_ms": 106.86962500000163,
+          "latency_ms": 2514.276083000027,
+          "tpot_ms": 18.8046171875,
+          "tokens_s": 53.17842900118862
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 112.108,
+          "ttft_ms": 219.58733299999267,
+          "latency_ms": 2532.2501250000187,
+          "tpot_ms": 18.0653203125,
+          "tokens_s": 55.354678616357916
+        }
+      ],
+      "batch_ms": 2532.2501250000187,
+      "throughput": 101.09585837220489,
+      "rss_mib": 897.953125,
+      "config": "Q8 / Metal",
+      "case": "2 запроса",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 2
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 140.763,
+          "ttft_ms": 295.3418750000196,
+          "latency_ms": 2616.439707999973,
+          "tpot_ms": 18.1333046875,
+          "tokens_s": 55.14714594132085
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 150.367,
+          "ttft_ms": 155.1810420000379,
+          "latency_ms": 2599.2752079999946,
+          "tpot_ms": 19.096109375,
+          "tokens_s": 52.366687913359314
+        }
+      ],
+      "batch_ms": 2617.145832999995,
+      "throughput": 97.81648266292866,
+      "rss_mib": 898.03125,
+      "config": "Q8 / Metal",
+      "case": "2 запроса",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 2
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 141.475,
+          "ttft_ms": 146.00195799999938,
+          "latency_ms": 3117.7294159999747,
+          "tpot_ms": 23.2147265625,
+          "tokens_s": 43.076105045120535
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 238.852,
+          "ttft_ms": 384.28608399999575,
+          "latency_ms": 3137.3365840000247,
+          "tpot_ms": 21.5062265625,
+          "tokens_s": 46.49816168791233
+        },
+        {
+          "slot": 2,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 239.593,
+          "ttft_ms": 386.44791699999814,
+          "latency_ms": 3138.893707999955,
+          "tpot_ms": 21.5029296875,
+          "tokens_s": 46.505290885144646
+        }
+      ],
+      "batch_ms": 3138.893707999955,
+      "throughput": 122.33609536420961,
+      "rss_mib": 902.234375,
+      "config": "Q8 / Metal",
+      "case": "3 запроса",
+      "repeat": 1,
+      "step": 1,
+      "parallel": 3
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 285.438,
+          "ttft_ms": 289.95695800000476,
+          "latency_ms": 3256.0523749999675,
+          "tpot_ms": 23.1714296875,
+          "tokens_s": 43.15659471540754
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 286.364,
+          "ttft_ms": 290.54583300001013,
+          "latency_ms": 3256.0742499999833,
+          "tpot_ms": 23.1659765625,
+          "tokens_s": 43.16675350603407
+        },
+        {
+          "slot": 2,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 287.048,
+          "ttft_ms": 292.12587500001064,
+          "latency_ms": 3257.2148749999883,
+          "tpot_ms": 23.1623828125,
+          "tokens_s": 43.17345102595973
+        }
+      ],
+      "batch_ms": 3257.2148749999883,
+      "throughput": 117.89213015920583,
+      "rss_mib": 905.84375,
+      "config": "Q8 / Metal",
+      "case": "3 запроса",
+      "repeat": 2,
+      "step": 1,
+      "parallel": 3
+    },
+    {
+      "requests": [
+        {
+          "slot": 0,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 112.82,
+          "ttft_ms": 117.27020799997945,
+          "latency_ms": 3087.6052499999673,
+          "tpot_ms": 23.2077421875,
+          "tokens_s": 43.08906880819339
+        },
+        {
+          "slot": 1,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 212.884,
+          "ttft_ms": 329.5681669999908,
+          "latency_ms": 3106.907417000002,
+          "tpot_ms": 21.697921875,
+          "tokens_s": 46.08736291709964
+        },
+        {
+          "slot": 2,
+          "input_tokens": 114,
+          "output_tokens": 128,
+          "processed_tokens": 114,
+          "cached_tokens": 0,
+          "prefill_ms": 214.047,
+          "ttft_ms": 331.8584590000455,
+          "latency_ms": 3108.2415000000196,
+          "tpot_ms": 21.6909296875,
+          "tokens_s": 46.1022194256744
+        }
+      ],
+      "batch_ms": 3108.2415000000196,
+      "throughput": 123.54252396411205,
+      "rss_mib": 907.6875,
+      "config": "Q8 / Metal",
+      "case": "3 запроса",
+      "repeat": 3,
+      "step": 1,
+      "parallel": 3
+    }
+  ]
+}
